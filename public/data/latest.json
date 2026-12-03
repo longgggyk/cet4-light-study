@@ -2,6 +2,24 @@
   "articles": [
     {
       "id": "news-1",
+      "title": "Is globalization ending? – level 1",
+      "url": "https://www.newsinlevels.com/products/is-globalization-ending-level-1/",
+      "publishedAt": "2026-12-03T14:00:33+00:00",
+      "source": "News in Levels",
+      "type": "external",
+      "note": "原站提供分级阅读与音频；点击后在原站学习。"
+    },
+    {
+      "id": "news-2",
+      "title": "Amazon workers are not happy – level 1",
+      "url": "https://www.newsinlevels.com/products/amazon-workers-are-not-happy-level-1/",
+      "publishedAt": "2026-12-03T06:00:37+00:00",
+      "source": "News in Levels",
+      "type": "external",
+      "note": "原站提供分级阅读与音频；点击后在原站学习。"
+    },
+    {
+      "id": "news-3",
       "title": "People trash many clothes – level 1",
       "url": "https://www.newsinlevels.com/products/people-trash-many-clothes-level-1/",
       "publishedAt": "2026-12-02T14:00:40+00:00",
@@ -10,120 +28,102 @@
       "note": "原站提供分级阅读与音频；点击后在原站学习。"
     },
     {
-      "id": "news-2",
+      "id": "news-4",
       "title": "Football fans fight at Europa League – level 1",
       "url": "https://www.newsinlevels.com/products/football-fans-fight-at-europa-league-level-1/",
       "publishedAt": "2026-12-02T06:00:32+00:00",
       "source": "News in Levels",
       "type": "external",
       "note": "原站提供分级阅读与音频；点击后在原站学习。"
-    },
-    {
-      "id": "news-3",
-      "title": "Is it safe to eat mold? – level 1",
-      "url": "https://www.newsinlevels.com/products/is-it-safe-to-eat-mold-level-1/",
-      "publishedAt": "2026-12-01T14:00:50+00:00",
-      "source": "News in Levels",
-      "type": "external",
-      "note": "原站提供分级阅读与音频；点击后在原站学习。"
-    },
-    {
-      "id": "news-4",
-      "title": "Argentina does not want an oil project – level 1",
-      "url": "https://www.newsinlevels.com/products/argentina-does-not-want-an-oil-project-level-1/",
-      "publishedAt": "2026-12-01T06:00:26+00:00",
-      "source": "News in Levels",
-      "type": "external",
-      "note": "原站提供分级阅读与音频；点击后在原站学习。"
     }
   ],
   "candidates": [],
-  "lastAttemptAt": "2026-12-02T18:15:30+00:00",
+  "lastAttemptAt": "2026-12-03T22:08:08+00:00",
   "sourceUrl": "https://www.newsinlevels.com/feed/",
-  "lastSuccessfulAt": "2026-12-02T18:15:30+00:00",
+  "lastSuccessfulAt": "2026-12-03T22:08:08+00:00",
   "paperHealth": {
     "202312-1": {
       "status": "verified",
-      "checkedAt": "2026-12-02T18:15:35+00:00"
+      "checkedAt": "2026-12-03T22:08:15+00:00"
     },
     "202312-2": {
       "status": "verified",
-      "checkedAt": "2026-12-02T18:15:35+00:00"
+      "checkedAt": "2026-12-03T22:08:15+00:00"
     },
     "202312-3": {
       "status": "verified",
-      "checkedAt": "2026-12-02T18:15:35+00:00"
+      "checkedAt": "2026-12-03T22:08:15+00:00"
     },
     "202406-1": {
       "status": "verified",
-      "checkedAt": "2026-12-02T18:15:35+00:00"
+      "checkedAt": "2026-12-03T22:08:15+00:00"
     },
     "202406-2": {
       "status": "verified",
-      "checkedAt": "2026-12-02T18:15:36+00:00"
+      "checkedAt": "2026-12-03T22:08:15+00:00"
     },
     "202406-3": {
       "status": "verified",
-      "checkedAt": "2026-12-02T18:15:36+00:00"
+      "checkedAt": "2026-12-03T22:08:15+00:00"
     },
     "202412-1": {
       "status": "verified",
-      "checkedAt": "2026-12-02T18:15:37+00:00"
+      "checkedAt": "2026-12-03T22:08:16+00:00"
     },
     "202412-2": {
       "status": "verified",
-      "checkedAt": "2026-12-02T18:15:37+00:00"
+      "checkedAt": "2026-12-03T22:08:16+00:00"
     },
     "202412-3": {
       "status": "verified",
-      "checkedAt": "2026-12-02T18:15:37+00:00"
+      "checkedAt": "2026-12-03T22:08:16+00:00"
     },
     "202506-1": {
       "status": "verified",
-      "checkedAt": "2026-12-02T18:15:37+00:00"
+      "checkedAt": "2026-12-03T22:08:16+00:00"
     },
     "202506-2": {
       "status": "verified",
-      "checkedAt": "2026-12-02T18:15:37+00:00"
+      "checkedAt": "2026-12-03T22:08:16+00:00"
     },
     "202506-3": {
       "status": "verified",
-      "checkedAt": "2026-12-02T18:15:37+00:00"
+      "checkedAt": "2026-12-03T22:08:16+00:00"
     },
     "202512-1": {
       "status": "verified",
-      "checkedAt": "2026-12-02T18:15:39+00:00"
+      "checkedAt": "2026-12-03T22:08:17+00:00"
     },
     "202512-2": {
       "status": "verified",
-      "checkedAt": "2026-12-02T18:15:39+00:00"
+      "checkedAt": "2026-12-03T22:08:18+00:00"
     },
     "202512-3": {
       "status": "verified",
-      "checkedAt": "2026-12-02T18:15:39+00:00"
+      "checkedAt": "2026-12-03T22:08:18+00:00"
     },
     "202606-1": {
       "status": "verified",
-      "checkedAt": "2026-12-02T18:15:39+00:00"
+      "checkedAt": "2026-12-03T22:08:18+00:00"
     },
     "202606-2": {
       "status": "verified",
-      "checkedAt": "2026-12-02T18:15:39+00:00"
+      "checkedAt": "2026-12-03T22:08:18+00:00"
     },
     "202606-3": {
       "status": "verified",
-      "checkedAt": "2026-12-02T18:15:39+00:00"
+      "checkedAt": "2026-12-03T22:08:18+00:00"
     }
   },
   "sources": {
     "news": {
       "status": "ok",
-      "checkedAt": "2026-12-02T18:15:30+00:00",
+      "checkedAt": "2026-12-03T22:08:08+00:00",
       "url": "https://www.newsinlevels.com/feed/"
     },
     "papers": {
       "status": "ok",
-      "checkedAt": "2026-12-02T18:15:30+00:00",
+      "checkedAt": "2026-12-03T22:08:08+00:00",
       "url": "https://eol.nju.edu.cn/cet4/",
       "count": 18
     }
