@@ -38,92 +38,92 @@
     }
   ],
   "candidates": [],
-  "lastAttemptAt": "2026-12-06T03:58:18+00:00",
+  "lastAttemptAt": "2026-12-07T04:17:41+00:00",
   "sourceUrl": "https://www.newsinlevels.com/feed/",
-  "lastSuccessfulAt": "2026-12-06T03:58:18+00:00",
+  "lastSuccessfulAt": "2026-12-07T04:17:41+00:00",
   "paperHealth": {
     "202312-1": {
       "status": "verified",
-      "checkedAt": "2026-12-06T03:58:22+00:00"
+      "checkedAt": "2026-12-07T04:17:47+00:00"
     },
     "202312-2": {
       "status": "verified",
-      "checkedAt": "2026-12-06T03:58:22+00:00"
+      "checkedAt": "2026-12-07T04:17:47+00:00"
     },
     "202312-3": {
       "status": "verified",
-      "checkedAt": "2026-12-06T03:58:22+00:00"
+      "checkedAt": "2026-12-07T04:17:47+00:00"
     },
     "202406-1": {
       "status": "verified",
-      "checkedAt": "2026-12-06T03:58:22+00:00"
+      "checkedAt": "2026-12-07T04:17:47+00:00"
     },
     "202406-2": {
       "status": "verified",
-      "checkedAt": "2026-12-06T03:58:22+00:00"
+      "checkedAt": "2026-12-07T04:17:47+00:00"
     },
     "202406-3": {
       "status": "verified",
-      "checkedAt": "2026-12-06T03:58:22+00:00"
+      "checkedAt": "2026-12-07T04:17:46+00:00"
     },
     "202412-1": {
       "status": "verified",
-      "checkedAt": "2026-12-06T03:58:23+00:00"
+      "checkedAt": "2026-12-07T04:17:49+00:00"
     },
     "202412-2": {
       "status": "verified",
-      "checkedAt": "2026-12-06T03:58:23+00:00"
+      "checkedAt": "2026-12-07T04:17:49+00:00"
     },
     "202412-3": {
       "status": "verified",
-      "checkedAt": "2026-12-06T03:58:23+00:00"
+      "checkedAt": "2026-12-07T04:17:49+00:00"
     },
     "202506-1": {
       "status": "verified",
-      "checkedAt": "2026-12-06T03:58:23+00:00"
+      "checkedAt": "2026-12-07T04:17:49+00:00"
     },
     "202506-2": {
       "status": "verified",
-      "checkedAt": "2026-12-06T03:58:23+00:00"
+      "checkedAt": "2026-12-07T04:17:49+00:00"
     },
     "202506-3": {
       "status": "verified",
-      "checkedAt": "2026-12-06T03:58:23+00:00"
+      "checkedAt": "2026-12-07T04:17:49+00:00"
     },
     "202512-1": {
       "status": "verified",
-      "checkedAt": "2026-12-06T03:58:25+00:00"
+      "checkedAt": "2026-12-07T04:17:50+00:00"
     },
     "202512-2": {
       "status": "verified",
-      "checkedAt": "2026-12-06T03:58:25+00:00"
+      "checkedAt": "2026-12-07T04:17:51+00:00"
     },
     "202512-3": {
       "status": "verified",
-      "checkedAt": "2026-12-06T03:58:25+00:00"
+      "checkedAt": "2026-12-07T04:17:51+00:00"
     },
     "202606-1": {
       "status": "verified",
-      "checkedAt": "2026-12-06T03:58:25+00:00"
+      "checkedAt": "2026-12-07T04:17:51+00:00"
     },
     "202606-2": {
       "status": "verified",
-      "checkedAt": "2026-12-06T03:58:25+00:00"
+      "checkedAt": "2026-12-07T04:17:51+00:00"
     },
     "202606-3": {
       "status": "verified",
-      "checkedAt": "2026-12-06T03:58:25+00:00"
+      "checkedAt": "2026-12-07T04:17:51+00:00"
     }
   },
   "sources": {
     "news": {
       "status": "ok",
-      "checkedAt": "2026-12-06T03:58:18+00:00",
+      "checkedAt": "2026-12-07T04:17:41+00:00",
       "url": "https://www.newsinlevels.com/feed/"
     },
     "papers": {
       "status": "ok",
-      "checkedAt": "2026-12-06T03:58:18+00:00",
+      "checkedAt": "2026-12-07T04:17:41+00:00",
       "url": "https://eol.nju.edu.cn/cet4/",
       "count": 18
     }
