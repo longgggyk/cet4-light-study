@@ -2,6 +2,24 @@
   "articles": [
     {
       "id": "news-1",
+      "title": "Search for extraterrestrial life – level 1",
+      "url": "https://www.newsinlevels.com/products/search-for-extraterrestrial-life-level-1/",
+      "publishedAt": "2026-12-28T14:00:25+00:00",
+      "source": "News in Levels",
+      "type": "external",
+      "note": "原站提供分级阅读与音频；点击后在原站学习。"
+    },
+    {
+      "id": "news-2",
+      "title": "Emily in Paris ends – level 1",
+      "url": "https://www.newsinlevels.com/products/emily-in-paris-ends-level-1/",
+      "publishedAt": "2026-12-28T06:00:20+00:00",
+      "source": "News in Levels",
+      "type": "external",
+      "note": "原站提供分级阅读与音频；点击后在原站学习。"
+    },
+    {
+      "id": "news-3",
       "title": "Pianist plays in the mountains – level 1",
       "url": "https://www.newsinlevels.com/products/pianist-plays-in-the-mountains-level-1/",
       "publishedAt": "2026-12-25T14:00:20+00:00",
@@ -10,120 +28,102 @@
       "note": "原站提供分级阅读与音频；点击后在原站学习。"
     },
     {
-      "id": "news-2",
+      "id": "news-4",
       "title": "Clint Eastwood dies – level 1",
       "url": "https://www.newsinlevels.com/products/clint-eastwood-dies-level-1/",
       "publishedAt": "2026-12-25T06:00:11+00:00",
       "source": "News in Levels",
       "type": "external",
       "note": "原站提供分级阅读与音频；点击后在原站学习。"
-    },
-    {
-      "id": "news-3",
-      "title": "Man gives food to dogs – level 1",
-      "url": "https://www.newsinlevels.com/products/man-gives-food-to-dogs-level-1/",
-      "publishedAt": "2026-12-24T14:00:57+00:00",
-      "source": "News in Levels",
-      "type": "external",
-      "note": "原站提供分级阅读与音频；点击后在原站学习。"
-    },
-    {
-      "id": "news-4",
-      "title": "Europe’s best Christmas markets – level 1",
-      "url": "https://www.newsinlevels.com/products/europes-best-christmas-markets-level-1/",
-      "publishedAt": "2026-12-24T06:00:03+00:00",
-      "source": "News in Levels",
-      "type": "external",
-      "note": "原站提供分级阅读与音频；点击后在原站学习。"
     }
   ],
   "candidates": [],
-  "lastAttemptAt": "2026-12-28T02:52:32+00:00",
+  "lastAttemptAt": "2026-12-29T04:39:42+00:00",
   "sourceUrl": "https://www.newsinlevels.com/feed/",
-  "lastSuccessfulAt": "2026-12-28T02:52:32+00:00",
+  "lastSuccessfulAt": "2026-12-29T04:39:42+00:00",
   "paperHealth": {
     "202312-1": {
       "status": "verified",
-      "checkedAt": "2026-12-28T02:52:39+00:00"
+      "checkedAt": "2026-12-29T04:39:48+00:00"
     },
     "202312-2": {
       "status": "verified",
-      "checkedAt": "2026-12-28T02:52:39+00:00"
+      "checkedAt": "2026-12-29T04:39:48+00:00"
     },
     "202312-3": {
       "status": "verified",
-      "checkedAt": "2026-12-28T02:52:39+00:00"
+      "checkedAt": "2026-12-29T04:39:48+00:00"
     },
     "202406-1": {
       "status": "verified",
-      "checkedAt": "2026-12-28T02:52:39+00:00"
+      "checkedAt": "2026-12-29T04:39:48+00:00"
     },
     "202406-2": {
       "status": "verified",
-      "checkedAt": "2026-12-28T02:52:39+00:00"
+      "checkedAt": "2026-12-29T04:39:48+00:00"
     },
     "202406-3": {
       "status": "verified",
-      "checkedAt": "2026-12-28T02:52:39+00:00"
+      "checkedAt": "2026-12-29T04:39:48+00:00"
     },
     "202412-1": {
       "status": "verified",
-      "checkedAt": "2026-12-28T02:52:42+00:00"
+      "checkedAt": "2026-12-29T04:39:49+00:00"
     },
     "202412-2": {
       "status": "verified",
-      "checkedAt": "2026-12-28T02:52:43+00:00"
+      "checkedAt": "2026-12-29T04:39:49+00:00"
     },
     "202412-3": {
       "status": "verified",
-      "checkedAt": "2026-12-28T02:52:42+00:00"
+      "checkedAt": "2026-12-29T04:39:49+00:00"
     },
     "202506-1": {
       "status": "verified",
-      "checkedAt": "2026-12-28T02:52:42+00:00"
+      "checkedAt": "2026-12-29T04:39:49+00:00"
     },
     "202506-2": {
       "status": "verified",
-      "checkedAt": "2026-12-28T02:52:42+00:00"
+      "checkedAt": "2026-12-29T04:39:49+00:00"
     },
     "202506-3": {
       "status": "verified",
-      "checkedAt": "2026-12-28T02:52:42+00:00"
+      "checkedAt": "2026-12-29T04:39:49+00:00"
     },
     "202512-1": {
       "status": "verified",
-      "checkedAt": "2026-12-28T02:52:46+00:00"
+      "checkedAt": "2026-12-29T04:39:51+00:00"
     },
     "202512-2": {
       "status": "verified",
-      "checkedAt": "2026-12-28T02:52:46+00:00"
+      "checkedAt": "2026-12-29T04:39:51+00:00"
     },
     "202512-3": {
       "status": "verified",
-      "checkedAt": "2026-12-28T02:52:46+00:00"
+      "checkedAt": "2026-12-29T04:39:51+00:00"
     },
     "202606-1": {
       "status": "verified",
-      "checkedAt": "2026-12-28T02:52:46+00:00"
+      "checkedAt": "2026-12-29T04:39:51+00:00"
     },
     "202606-2": {
       "status": "verified",
-      "checkedAt": "2026-12-28T02:52:46+00:00"
+      "checkedAt": "2026-12-29T04:39:51+00:00"
     },
     "202606-3": {
       "status": "verified",
-      "checkedAt": "2026-12-28T02:52:46+00:00"
+      "checkedAt": "2026-12-29T04:39:51+00:00"
     }
   },
   "sources": {
     "news": {
       "status": "ok",
-      "checkedAt": "2026-12-28T02:52:32+00:00",
+      "checkedAt": "2026-12-29T04:39:42+00:00",
       "url": "https://www.newsinlevels.com/feed/"
     },
     "papers": {
       "status": "ok",
-      "checkedAt": "2026-12-28T02:52:32+00:00",
+      "checkedAt": "2026-12-29T04:39:42+00:00",
       "url": "https://eol.nju.edu.cn/cet4/",
       "count": 18
     }
